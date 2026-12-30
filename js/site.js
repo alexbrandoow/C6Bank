@@ -180,7 +180,7 @@
       ['Pix ilimitado e sem custo', 'Receba e pague quantas vezes precisar. Pix Cobrança e link de pagamento ajudam a vender.', slip('Pix recebido', 'R$ 2.350,00', 'Pedido de exemplo')],
       ['Cartão C6 Business', 'Crédito e débito sem anuidade, com cor à sua escolha. Crédito sujeito a análise.', cards('azul', 'ceu')],
       ['C6 Pay, a maquininha', 'Venda no cartão e receba no C6 Bank. Quem atinge o faturamento mensal ganha reembolso da taxa de adesão.', '<div class="art-pos"><div><svg><use href="#c6"/></svg>R$ 89,90</div><p>' + '<i></i>'.repeat(12) + '</p></div>'],
-      ['100 TEDs e 100 depósitos por boleto grátis por mês', 'Mais espaço para pagar fornecedores e receber de clientes. Benefícios variam conforme o tipo de conta.', '<div class="art-big">100</div>']
+      ['100 TEDs e 100 boletos grátis', 'Todo mês, 100 TEDs e 100 depósitos por boleto sem custo. Benefícios variam conforme o tipo de conta.', '<div class="art-big">100</div>']
     ],
     pf: [
       ['Cartão C6 com anuidade zero', 'O C6 Platinum pontua no crédito e no débito. Crédito sujeito a análise.', cards('pink', 'boreal')],

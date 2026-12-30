@@ -207,7 +207,7 @@ section{position:relative;overflow:clip}
 .art-pos p i{height:3.2rem;border-radius:1rem;background:#4a4a4a}
 .art-pos p i:last-child{background:var(--green)}
 .art-pos p i:nth-last-child(3){background:#e0564f}
-.art-big{font-weight:900;font-size:30rem;letter-spacing:-.07em;line-height:.8;color:var(--ink)}
+.art-big{font-weight:900;font-size:24rem;letter-spacing:-.07em;line-height:.8;color:var(--ink)}
 
 /* convite e rodapé */
 .fim-wrap{display:flex;flex-direction:column;background:var(--yellow)}
@@ -309,7 +309,7 @@ section{position:relative;overflow:clip}
   .rows{position:absolute;left:9.6rem;right:9.6rem;top:42rem}
   .row-btn{font-size:4.4rem;padding:3.2rem 0}
   .row.open{padding:0 4rem}
-  .row.open .row-btn{font-size:6.4rem;padding:4rem 0 1.8rem}
+  .row.open .row-btn{font-size:6.4rem;padding:4rem 56rem 1.8rem 0}
   .row.open .row-btn i{opacity:0}
   .row-body p{width:62rem}
   .row-art{right:9rem;top:50%;height:0;display:flex;align-items:center}
