@@ -40,6 +40,17 @@ h1,h2{font-weight:700;letter-spacing:-.045em;line-height:1.04;text-wrap:balance}
 .seg:has(button:last-child[aria-pressed=true])::before{transform:translateX(100%)}
 .seg button[aria-pressed=true]{color:var(--marble);font-weight:700}
 
+/* barra de rolagem: preta, sobre o conteúdo e sem trilho */
+.barra{display:none}
+@media (hover:hover) and (pointer:fine){
+  html.js{scrollbar-width:none}
+  html.js::-webkit-scrollbar{display:none}
+  .barra{display:block;position:fixed;z-index:60;right:0;top:0;width:16px;touch-action:none;will-change:transform}
+  .barra::before{content:"";position:absolute;inset:4px 4px 4px 5px;border-radius:9px;background:var(--ink);box-shadow:0 0 0 1px rgb(255 255 255/.4);transition:inset .25s var(--out)}
+  .barra:hover::before,.barra.pega::before{inset:4px 3px 4px 3px}
+  .barra[hidden],.menu-on .barra{display:none}
+}
+
 /* letras que sobem */
 .js [data-split] .w{display:inline-block;overflow:hidden;padding:.12em .06em .18em 0;margin:-.12em -.06em -.18em 0;vertical-align:top}
 .js [data-split] .l{display:inline-block;transform:translateY(125%);transition:transform 1s var(--out);transition-delay:calc(var(--i)*22ms)}

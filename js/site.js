@@ -237,6 +237,19 @@
   $('.get-x').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close() });
 
+  /* ---------- barra de rolagem ---------- */
+  const barra = document.createElement('div'); barra.className = 'barra'; barra.setAttribute('aria-hidden', 'true'); document.body.append(barra);
+  let bh = 0, pega = null;
+  function rola() {
+    const total = root.scrollHeight, vis = innerHeight;
+    barra.hidden = total <= vis + 1; bh = Math.max(56, vis * vis / total);
+    barra.style.height = bh + 'px'; barra.style.transform = `translateY(${clamp(scrollY / (total - vis || 1), 0, 1) * (vis - bh)}px)`;
+  }
+  barra.addEventListener('pointerdown', e => { if (e.button) return; e.preventDefault(); barra.setPointerCapture(e.pointerId); barra.classList.add('pega'); pega = { y: e.clientY, s: scrollY } });
+  barra.addEventListener('pointermove', e => { if (pega) scrollTo({ top: pega.s + (e.clientY - pega.y) / (innerHeight - bh) * (root.scrollHeight - innerHeight), behavior: 'instant' }) });
+  ['pointerup', 'pointercancel'].forEach(t => barra.addEventListener(t, () => { pega = null; barra.classList.remove('pega') }));
+  addEventListener('scroll', rola, { passive: true }); new ResizeObserver(rola).observe(document.body); addEventListener('resize', rola); rola();
+
   /* ---------- laço único de animação ---------- */
   addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mouse.x = e.clientX / innerWidth * 2 - 1; mouse.y = e.clientY / innerHeight * 2 - 1; wake() } }, { passive: true });
   const photo = $('.carbon-photo img'), pbox = $('.carbon-photo'), flogo = $('.fim-logo'), fim = $('.fim');
