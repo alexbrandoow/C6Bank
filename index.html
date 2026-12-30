@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C6 Bank: para uma vida extraordinária</title>
+<meta name="description" content="Conta, cartões, câmbio e investimentos em um app só, no Brasil e no mundo.">
+<meta name="theme-color" content="#fbfbfb">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/satoshi-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/app.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" class="sr" aria-hidden="true"><symbol id="c6" viewBox="42 40 1293 684"><path fill="currentColor" fill-rule="evenodd" d="M355 43C-34.8 76.7 -73.9 627.1 307.4 712.5C516.6 759.3 707.5 641.4 741 444.7L745 419L521 419C474.7 561.4 301.9 551 275.1 419.5C241 251.5 437.3 163.7 512.6 313.3L521 333.5L743.5 333.5C741.5 325 740 317 737.9 307.2C709.9 164.3 597.9 62.2 449 43.9C418 40 386 40 355 43ZM974.5 63.5L1192 63.5L1072 258L1099 258C1261.5 258 1362 383.4 1325.1 540C1293.1 676.1 1139.9 751.8 976.5 712.5C773.4 663.6 729.5 461 872 230ZM1039.5 395C958 412.6 955.7 534.5 1036.5 556.2C1082.7 568.5 1130.4 542.1 1140.7 498.3C1155.7 434.1 1103.8 381 1039.5 395Z"/></symbol></svg>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="#inicio" class="nav-logo" aria-label="C6 Bank, voltar ao início"><svg><use href="#c6"/></svg></a>
+    <nav class="nav-links" id="menu" aria-label="Principal">
+      <a href="#app">Conta</a><a href="#cores">Cartões</a><a href="#global">Global</a><a href="#app" data-step="3">Investir</a><a href="#empresas">Empresas</a>
+    </nav>
+    <button class="btn nav-cta" data-baixar>Abrir conta</button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio" data-fg="ink" data-bg="#fbfbfb">
+  <div class="frame">
+    <h1 data-split><span class="thin">Para uma vida</span> <span>extraordinária.</span></h1>
+    <p class="hero-p">Conta, cartões, câmbio e investimentos em um app só, no Brasil e no mundo.</p>
+    <button class="btn btn-accent hero-cta" data-baixar>Abrir minha conta</button>
+    <p class="hero-stat"><b>50 mi+</b>downloads no Google Play</p>
+    <div class="wheel" id="wheel" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="demo" id="app" data-fg="marble" data-bg="#121212" data-step="0">
+  <div class="demo-pin">
+    <div class="words" aria-hidden="true"><b>Início</b><b>Pix</b><b>Dólar</b><b>Render</b></div>
+    <div class="frame">
+      <div class="demo-copy">
+        <div class="on"><h2>O app inteiro, aqui&nbsp;na&nbsp;página.</h2><p>Toque, arraste e explore. É assim que seu dia a dia fica dentro do C6.</p></div>
+        <div><h2>Pix em <br>três toques.</h2><p>Digite um valor no teclado do celular e envie. O comprovante aparece na hora.</p></div>
+        <div><h2>Dólar e euro na&nbsp;mesma&nbsp;conta.</h2><p>Compre moeda 24h por dia e pague em mais de 190 países.</p></div>
+        <div><h2>Invista aqui <br>e lá fora.</h2><p>Renda fixa, ETFs, ADRs e REITs, sem sair do app.</p></div>
+      </div>
+      <div class="demo-steps" role="group" aria-label="Partes do app">
+        <button aria-current="true">Início</button><button>Pix</button><button>Conta Global</button><button>Investir</button>
+      </div>
+      <div class="phone-box"><div class="phone" id="phone" role="group" aria-label="Demonstração interativa do app do C6 Bank com dados fictícios"></div></div>
+      <div class="floats" aria-live="polite">
+        <div class="float glass on"><strong>Experimente agora</strong><span>Clique em qualquer botão do celular</span></div>
+        <div class="float glass" id="fPix"><div class="float-top"><i class="ok"></i><strong>Pix pronto</strong></div><em>R$ 150,00</em><span>para Lucas Carvalho</span></div>
+        <div class="float glass" id="fFx"><span>Você recebe</span><em>US$ 183,81</em><span class="sky">por R$ 1.000,00</span><small>Cotação ilustrativa: US$ 1 = R$ 5,40</small></div>
+        <div class="float glass"><strong>Arraste o dedo no gráfico</strong><span>O saldo acompanha cada ponto da linha. Valores ilustrativos.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cores" id="cores" data-fg="marble" data-bg="#1f5a48">
+  <div class="wave" aria-hidden="true"></div>
+  <div class="cores-word" aria-hidden="true">Boreal</div>
+  <div class="frame">
+    <div class="cores-copy"><h2 data-split>Qual é a <br>sua cor?</h2><p>Escolha o cartão e veja o site inteiro vestir a cor dele.</p></div>
+    <div class="cores-card" id="coresCard"></div>
+    <label class="cores-name"><span>Seu nome no cartão</span><input id="nome" type="text" maxlength="20" value="Alex Brandow" autocomplete="off" spellcheck="false"><span>Digite para ver ao vivo</span></label>
+    <div class="swatches glass" id="swatches" role="radiogroup" aria-label="Cor do cartão"></div>
+  </div>
+</section>
+
+<section class="global" id="global" data-fg="ink" data-bg="#fbfbfb">
+  <div class="frame">
+    <h2 data-split>Quanto vale lá fora?</h2>
+    <div class="seg global-seg" role="group" aria-label="Moeda"><button aria-pressed="true" data-cur="USD">Dólar</button><button aria-pressed="false" data-cur="EUR">Euro</button></div>
+    <div class="g-in"><label for="fx">Você envia</label><div class="roll thin" id="rIn" aria-hidden="true"></div></div>
+    <input class="range" id="fx" type="range" min="0" max="1000" value="565">
+    <div class="g-out"><span>Você recebe</span><div class="roll" id="rOut" aria-hidden="true"></div><output class="sr" id="fxSr" for="fx"></output></div>
+    <button class="btn btn-yellow global-cta" data-baixar>Abrir Conta Global</button>
+    <ul class="g-facts"><li>Spread a partir de 0,75%</li><li>Câmbio 24 horas</li><li>Cartão aceito em mais de 190 países</li><li class="mute" id="fxNote">Cotação ilustrativa: US$ 1 = R$ 5,40</li></ul>
+  </div>
+</section>
+
+<section class="carbon" id="carbon" data-fg="marble" data-bg="#121212">
+  <div class="carbon-photo"><img src="assets/sala-vip.jpg" alt="Sala VIP com poltronas e mesa de mármore sob luz natural" width="1080" height="1046" loading="lazy"></div>
+  <div class="frame">
+    <div class="carbon-copy"><h2 data-split>C6 Carbon</h2><p>Até 3,5 pontos por dólar gasto, e eles não expiram.</p></div>
+    <div class="c-spend"><label for="gasto">Seu gasto por mês</label><strong id="gastoV">R$ 8.000</strong><input class="range dark" id="gasto" type="range" min="500" max="30000" step="500" value="8000"></div>
+    <div class="c-points"><span>Você junta até</span><strong id="pontos">5.185</strong><span class="big">pontos por mês</span></div>
+    <div class="c-cta"><button class="btn btn-light" data-baixar>Pedir meu Carbon</button><small>Sujeito a análise. Dólar ilustrativo a R$ 5,40.</small></div>
+    <div class="carbon-card" id="carbonCard" aria-hidden="true"></div>
+    <div class="vip glass"><strong>Salas VIP no mundo todo</strong><span>Inclui o Espaço C6 Bank, em Guarulhos. Consulte condições.</span></div>
+  </div>
+</section>
+
+<section class="emp" id="empresas" data-fg="ink" data-bg="#efefee">
+  <div class="frame">
+    <h2 data-split>O banco da sua vida <br>e do seu negócio.</h2>
+    <div class="seg emp-seg" role="group" aria-label="Perfil"><button aria-pressed="false" data-perfil="pf">Para mim</button><button aria-pressed="true" data-perfil="pj">Para empresa</button></div>
+    <div class="rows" id="rows"></div>
+  </div>
+</section>
+
+</main>
+
+<div class="fim-wrap">
+<section class="fim" id="abrir" data-fg="ink" data-bg="#ffce2e">
+  <div class="frame">
+    <h2 data-split>Sua conta abre <br>em minutos.</h2>
+    <div class="fim-cta">
+      <a class="store" href="https://apps.apple.com/br/app/id1463463143" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Baixar na</small> App Store</span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.c6bank.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.2V3c0-.6.2-1 .6-1.2z"/><path fill="#ea4335" d="M16.8 8.9 5 2.1c-.5-.3-1-.4-1.4-.3L13.8 12z"/><path fill="#34a853" d="M16.8 15.1 5 21.9c-.5.3-1 .4-1.4.3L13.8 12z"/><path fill="#fbbc04" d="m16.8 8.9 3.8 2.2c.9.5.9 1.3 0 1.8l-3.8 2.2-3-3.1z"/></svg><span><small>Baixar no</small> Google Play</span></a>
+    </div>
+    <svg class="fim-logo" aria-hidden="true"><use href="#c6"/></svg>
+  </div>
+</section>
+
+<footer class="foot" data-fg="marble">
+  <div class="foot-in">
+    <div class="foot-cols">
+      <div><h3>Para você</h3><a href="#app">Conta</a><a href="#cores">Cartões</a><a href="#global">Conta Global</a><a href="#app" data-step="3">C6 Invest</a></div>
+      <div><h3>Para empresa</h3><a href="#empresas" data-row="0">Conta PJ</a><a href="#empresas" data-row="1">C6 Business</a><a href="#empresas" data-row="2">C6 Pay</a></div>
+      <div><h3>Ajuda</h3><a href="https://www.c6bank.com.br/" target="_blank" rel="noopener">Site do C6 Bank</a><a href="tel:30036116">Atendimento 24h</a></div>
+      <div><h3>Siga</h3><a href="https://www.instagram.com/c6bank/" target="_blank" rel="noopener">Instagram</a><a href="https://www.c6bank.com.br/blog/" target="_blank" rel="noopener">Blog</a></div>
+    </div>
+    <div class="foot-tel"><span>Capitais e regiões metropolitanas</span><a href="tel:30036116">3003 6116</a><span>Demais regiões</span><a href="tel:08006606116">0800 660 6116</a></div>
+    <p class="foot-legal">© Banco C6 S.A. CNPJ 31.872.495/0001-72. Av. 9 de Julho, 3186, São Paulo, SP. Crédito sujeito a análise. Saldos, cotações e simulações desta página são ilustrativos.</p>
+  </div>
+</footer>
+</div>
+
+<dialog class="get" id="baixar" aria-labelledby="getT">
+  <button class="get-x" aria-label="Fechar">×</button>
+  <h2 id="getT">Aponte a câmera e abra sua conta</h2>
+  <div class="seg" role="group" aria-label="Seu celular"><button aria-pressed="true" data-loja="ios">iPhone</button><button aria-pressed="false" data-loja="android">Android</button></div>
+  <img id="qr" src="assets/qr-ios.svg" alt="QR code para baixar o app do C6 Bank" width="240" height="240">
+  <a id="lojaLink" class="btn" target="_blank" rel="noopener" href="https://apps.apple.com/br/app/id1463463143">Abrir na App Store</a>
+</dialog>
+
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
